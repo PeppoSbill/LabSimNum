@@ -1,0 +1,9 @@
+10000000
+100
+1 0 0
+3.0
+
+Numero_lanci(INT)
+Numero_blocchi(INT)
+Coordinate_punto_iniziale
+Delta (o sigma se Gauss)
